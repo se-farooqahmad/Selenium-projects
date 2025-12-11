@@ -1,0 +1,82 @@
+declare i, j, temp,n : integer
+
+for i <- 1 to 6 
+    flag = false
+    for j <- 1 to 5 
+        if array(j) > array(j+1)
+            then swap(array(j),array(j+1))
+            flag = true
+        end if
+    next
+    if flag = false
+        then break
+    end if
+next
+
+
+i = rows
+j = columns
+
+array[5][5]
+rows = 4
+columns = 3
+
+
+for rows 1 to 5
+    for columns 1 to 5
+        array[rows][columns]
+
+rows = length(array)
+columns= length(array[0]) 
+
+
+function findBaseNumber(factorial : integer) returns integer 
+    declare basenumber = 1
+    declare num : 1
+    while (num < = factorial)
+        if (num = factorial)
+            then return basenumber
+            else return -1
+        basenumber = basenumber + 1
+        num = num * basenumber
+
+
+
+    
+
+function ispalindrome(word : string) returns boolean 
+    int t = length(word)  
+    int n = length(word)/2 
+    for i 1 to n 
+        if (mid(word,i,1) <> mid(word,t,1))
+            return false
+        endif
+        t = t - 1
+    next
+    return true
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
